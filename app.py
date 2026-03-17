@@ -1,3 +1,8 @@
+# LAWScribe: AI-Powered Legal Document Analysis
+# Technologies: NLP, RAG, FAISS, Mistral-7B
+# Description:
+# This system performs legal document summarization,
+# precedent extraction, and question-answering using LLM.
 import streamlit as st
 import pandas as pd
 import json
